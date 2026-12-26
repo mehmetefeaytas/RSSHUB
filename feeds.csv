@@ -1,271 +1,271 @@
-country,site,rss_url
-Türkiye,BBC Türkçe,https://feeds.bbci.co.uk/turkce/rss.xml
-Türkiye,Cumhuriyet,https://www.cumhuriyet.com.tr/rss
-Türkiye,DW Türkçe,https://rss.dw.com/rdf/rss-tur-all
-Türkiye,Hürriyet,https://www.hurriyet.com.tr/rss/anasayfa
-Türkiye,Webrazzi,https://webrazzi.com/feed
-Türkiye,Euronews Türkçe,https://tr.euronews.com/rss
-Türkiye,Sözcü,https://www.sozcu.com.tr/feeds-rss-category-sozcu
-Türkiye,NTV,https://www.ntv.com.tr/turkiye.rss
-Türkiye,Anadolu Ajansı,https://www.aa.com.tr/tr/rss/default?cat=guncel
-United States,The New York Times,https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
-United States,CNN,http://rss.cnn.com/rss/edition.rss
-United States,NPR,https://feeds.npr.org/1001/rss.xml
-United States,The Washington Post World,https://feeds.washingtonpost.com/rss/world
-United States,TechCrunch,https://techcrunch.com/feed/
-United States,The Verge,https://www.theverge.com/rss/index.xml
-United States,Wired,https://www.wired.com/feed/rss
-United States,NBC News,https://feeds.nbcnews.com/nbcnews/public/news
-United States,Fox News,https://moxie.foxnews.com/google-publisher/latest.xml
-United Kingdom,BBC News,https://feeds.bbci.co.uk/news/rss.xml
-United Kingdom,The Guardian World,https://www.theguardian.com/world/rss
-United Kingdom,Sky News,https://feeds.skynews.com/feeds/rss/home.xml
-United Kingdom,Financial Times,https://www.ft.com/rss/home/international
-United Kingdom,The Economist,https://www.economist.com/finance-and-economics/rss.xml
-United Kingdom,Daily Mail,https://www.dailymail.com/articles.rss
-United Kingdom,Metro,https://metro.co.uk/feed/
-United Kingdom,Evening Standard,https://www.standard.co.uk/rss
-United Kingdom,The Sun,https://www.thesun.co.uk/feed/
-Germany,Tagesschau,https://www.tagesschau.de/index~rss2.xml
-Germany,Der Spiegel,https://www.spiegel.de/schlagzeilen/index.rss
-Germany,ZDF heute,https://www.zdfheute.de/rss/zdf/nachrichten
-Germany,Die Zeit,https://newsfeed.zeit.de/index
-Germany,heise online,https://www.heise.de/rss/heise-atom.xml
-Germany,Süddeutsche Zeitung,https://rss.sueddeutsche.de/rss/Topthemen
-Germany,n-tv,https://www.n-tv.de/rss
-Germany,Stern,https://www.stern.de/feed/standard/all/
-Germany,Handelsblatt,https://feeds.cms.handelsblatt.com/schlagzeilen
-France,Le Monde,https://www.lemonde.fr/rss/une.xml
-France,Le Figaro,https://www.lefigaro.fr/rss/figaro_actualites.xml
-France,France 24,https://www.france24.com/fr/rss
-France,RFI,https://www.rfi.fr/fr/rss
-France,Franceinfo,https://www.franceinfo.fr/titres.rss
-France,Libération,https://www.liberation.fr/arc/outboundfeeds/rss/?outputType=xml
-France,Mediapart,https://www.mediapart.fr/articles/feed
-France,L'Express,https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml
-France,Courrier international,https://www.courrierinternational.com/feed/all/rss.xml
-Spain,El País,https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
-Spain,El Mundo,https://www.elmundo.es/rss/portada.xml
-Spain,20minutos,https://www.20minutos.es/rss
-Spain,La Vanguardia,https://www.lavanguardia.com/rss/home.xml
-Spain,Xataka,https://www.xataka.com/feedburner.xml
-Spain,ElDiario.es,https://www.eldiario.es/rss/
-Spain,El Español,https://www.elespanol.com/rss/
-Spain,Marca,https://www.marca.com/rss/portada.xml
-Spain,Cinco Días,https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada
-Italy,ANSA,https://www.ansa.it/sito/ansait_rss.xml
-Italy,la Repubblica,https://www.repubblica.it/rss/homepage/rss2.0.xml
-Italy,Corriere della Sera,https://www.corriere.it/rss/homepage.xml
-Italy,Il Sole 24 Ore,https://www.ilsole24ore.com/rss/italia.xml
-Italy,Wired Italia,https://www.wired.it/feed/rss
-Italy,Il Fatto Quotidiano,https://www.ilfattoquotidiano.it/feed/
-Italy,Rai News,https://www.rainews.it/rss/tutti
-Italy,Il Messaggero,https://www.ilmessaggero.it/rss/home.xml
-Italy,Adnkronos,https://www.adnkronos.com/RSS_PrimaPagina.xml
-Netherlands,NOS Nieuws,https://feeds.nos.nl/nosnieuwsalgemeen
-Netherlands,NRC,https://www.nrc.nl/rss/
-Netherlands,De Telegraaf,https://www.telegraaf.nl/rss/
-Netherlands,NU.nl,https://www.nu.nl/rss/Algemeen
-Netherlands,RTL Nieuws,https://www.rtl.nl/rss.xml
-Netherlands,Algemeen Dagblad,https://www.ad.nl/home/rss.xml
-Netherlands,Het Parool,https://www.parool.nl/rss.xml
-Netherlands,Trouw,https://www.trouw.nl/rss.xml
-Netherlands,DutchNews.nl,https://www.dutchnews.nl/feed/
-Russia,Meduza (English),https://meduza.io/rss/en/all
-Russia,BBC Russian,https://feeds.bbci.co.uk/russian/rss.xml
-Russia,The Moscow Times,https://www.themoscowtimes.com/rss/news
-Russia,Novaya Gazeta Europe,https://novayagazeta.eu/feed/rss
-Russia,Kommersant,https://www.kommersant.ru/rss/news.xml
-Russia,Meduza (RU),https://meduza.io/rss/all
-Russia,RBC,https://rssexport.rbc.ru/rbcnews/news/30/full.rss
-Russia,TASS,https://tass.com/rss/v2.xml
-Russia,Lenta.ru,https://lenta.ru/rss/news
-Ukraine,Ukrainska Pravda,https://www.pravda.com.ua/rss/
-Ukraine,Kyiv Post,https://www.kyivpost.com/feed
-Ukraine,Ukrinform (English),https://www.ukrinform.net/rss/block-lastnews
-Ukraine,Espreso,https://espreso.tv/rss
-Ukraine,The New Voice of Ukraine,https://english.nv.ua/rss/all_english.xml
-Ukraine,Ukrainska Pravda (EN),https://www.pravda.com.ua/eng/rss/
-Ukraine,Ukrinform (UA),https://www.ukrinform.ua/rss/block-lastnews
-Ukraine,TSN,https://tsn.ua/rss
-Ukraine,ArmyInform,https://armyinform.com.ua/feed/
-Japan,The Japan Times,https://www.japantimes.co.jp/feed/
-Japan,NHK News,https://www3.nhk.or.jp/rss/news/cat0.xml
-Japan,The Asahi Shimbun,https://www.asahi.com/rss/asahi/newsheadlines.rdf
-Japan,Nikkei Asia,https://asia.nikkei.com/rss/feed/nar
-Japan,SoraNews24,https://soranews24.com/feed/
-Japan,Nippon.com,https://www.nippon.com/list/feed/rss_en
-Japan,Anime News Network,https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us
-Japan,Tokyo Cheapo,https://tokyocheapo.com/feed/
-Japan,Unseen Japan,https://unseen-japan.com/feed/
-South Korea,Yonhap,https://en.yna.co.kr/RSS/news.xml
-South Korea,The Korea Times,https://feed.koreatimes.co.kr/k/allnews.xml
-South Korea,Chosun Ilbo,https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml
-South Korea,The Hankyoreh,https://www.hani.co.kr/rss
-South Korea,KBS World,https://world.kbs.co.kr/rss/rss_news.htm?lang=e
-South Korea,Korea Herald,https://www.koreaherald.com/rss/newsAll
-South Korea,Donga Ilbo,https://rss.donga.com/national.xml
-South Korea,Maeil Business Newspaper,https://www.mk.co.kr/rss/30000001/
-South Korea,SBS News,https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01
-China,ECNS,https://www.ecns.cn/rss/rss.xml
-China,CGTN,https://www.cgtn.com/subscribe/rss/section/china.xml
-China,South China Morning Post,https://www.scmp.com/rss/91/feed/
-China,Sixth Tone,https://api.sixthtone.com/cont/output/rssApi
-China,Pandaily,https://pandaily.com/feed/
-China,Global Times,https://www.globaltimes.cn/rss/outbrain.xml
-China,CGTN World,https://www.cgtn.com/subscribe/rss/section/world.xml
-China,China Digital Times,https://chinadigitaltimes.net/feed/
-China,People's Daily Online,http://en.people.cn/rss/90777.xml
-India,The Times of India,https://timesofindia.indiatimes.com/rssfeedstopstories.cms
-India,The Hindu,https://www.thehindu.com/news/national/feeder/default.rss
-India,Hindustan Times,https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml
-India,The Indian Express,https://indianexpress.com/section/india/feed/
-India,Mint,https://www.livemint.com/rss/news
-India,NDTV,https://feeds.feedburner.com/ndtvnews-top-stories
-India,The Economic Times,https://economictimes.indiatimes.com/rssfeedstopstories.cms
-India,India Today,https://www.indiatoday.in/rss/home
-India,BBC Hindi,https://feeds.bbci.co.uk/hindi/rss.xml
-Brazil,G1,https://g1.globo.com/rss/g1/
-Brazil,Folha de S.Paulo,https://feeds.folha.uol.com.br/emcimadahora/rss091.xml
-Brazil,O Globo,https://oglobo.globo.com/rss/oglobo/
-Brazil,Estadão,https://www.estadao.com.br/arc/outboundfeeds/rss/?outputType=xml
-Brazil,CNN Brasil,https://admin.cnnbrasil.com.br/feed/
-Brazil,Metrópoles,https://www.metropoles.com/feed
-Brazil,Exame,https://exame.com/feed/
-Brazil,InfoMoney,https://www.infomoney.com.br/feed/
-Brazil,Agência Brasil,https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
-Mexico,El Financiero,https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml
-Mexico,Expansión,https://expansion.mx/rss
-Mexico,La Jornada,https://www.jornada.com.mx/rss/edicion.xml?v=1
-Mexico,Reforma,https://www.reforma.com/rss/portada.xml
-Mexico,Xataka México,https://www.xataka.com.mx/feedburner.xml
-Mexico,Excélsior,https://www.excelsior.com.mx/rss
-Mexico,24 Horas,https://24-horas.mx/feed/
-Mexico,Alto Nivel,https://www.altonivel.com.mx/feed/
-Mexico,Diario de Yucatán,https://www.yucatan.com.mx/feed
-Canada,CBC Top Stories,https://www.cbc.ca/webfeed/rss/rss-topstories
-Canada,The Globe and Mail,https://www.theglobeandmail.com/arc/outboundfeeds/rss/?outputType=xml
-Canada,National Post,https://nationalpost.com/feed/
-Canada,La Presse,https://www.lapresse.ca/actualites/rss
-Canada,Global News,https://globalnews.ca/feed/
-Canada,Le Devoir,https://www.ledevoir.com/rss/manchettes.xml
-Canada,Financial Post,https://financialpost.com/feed/
-Canada,Toronto Sun,https://torontosun.com/feed/
-Canada,The Tyee,https://thetyee.ca/rss2.xml
-Australia,ABC News,https://www.abc.net.au/news/feed/51120/rss.xml
-Australia,The Sydney Morning Herald,https://www.smh.com.au/rss/feed.xml
-Australia,The Guardian Australia,https://www.theguardian.com/au/rss
-Australia,SBS News,https://www.sbs.com.au/news/feed
-Australia,7News,https://7news.com.au/rss
-Australia,The Age,https://www.theage.com.au/rss/feed.xml
-Australia,Brisbane Times,https://www.brisbanetimes.com.au/rss/feed.xml
-Australia,The Conversation AU,https://theconversation.com/au/articles.atom
-Australia,Crikey,https://www.crikey.com.au/feed/
-Saudi Arabia,Saudi Gazette,https://saudigazette.com.sa/rssFeed/74
-Saudi Arabia,Al Watan,https://www.alwatan.com.sa/rss.xml
-Saudi Arabia,Al Madina,https://www.al-madina.com/rssFeed/193
-Saudi Arabia,Asharq Al-Awsat,https://english.aawsat.com/feed
-Saudi Arabia,Sabq,https://sabq.org/api/rss/articles
-Saudi Arabia,Al Bilad,https://www.albiladpress.com/rss
-Saudi Arabia,Al Jazirah,https://www.al-jazirah.com/rss/ln.xml
-Saudi Arabia,Ajel,https://ajel.sa/rss.xml
-Saudi Arabia,Asharq Al-Awsat Arabic,https://aawsat.com/feed
-Egypt,Egypt Independent,https://www.egyptindependent.com/feed/
-Egypt,Daily News Egypt,https://dailynewsegypt.com/feed/
-Egypt,Mada Masr,https://www.madamasr.com/en/feed/
-Egypt,Enterprise,https://enterpriseam.com/egypt/feed/
-Egypt,Sada Elbalad English,https://see.news/feed
-Egypt,Egyptian Streets,https://egyptianstreets.com/feed/
-Egypt,Cairo 24,https://www.cairo24.com/rss.aspx
-Egypt,Dostor,https://www.dostor.org/rss
-Egypt,Daily News Egypt – Egypt,https://dailynewsegypt.com/category/egypt/feed/
-Argentina,Clarín,https://www.clarin.com/rss/lo-ultimo/
-Argentina,La Nación,https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
-Argentina,Infobae,https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml
-Argentina,El Destape,https://www.eldestapeweb.com/adjuntos/177/rss/home.xml
-Argentina,TN,https://tn.com.ar/arc/outboundfeeds/rss/?outputType=xml
-Argentina,Perfil,https://www.perfil.com/feed
-Argentina,El Cronista,https://www.cronista.com/arc/outboundfeeds/rss/?outputType=xml
-Argentina,Clarín Mundo,https://www.clarin.com/rss/mundo/
-Argentina,Infobae América,https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/
-Ireland,The Irish Times,https://www.irishtimes.com/arc/outboundfeeds/rss/?outputType=xml
-Ireland,RTÉ News,https://www.rte.ie/feeds/rss/?index=/news/
-Ireland,Irish Independent,https://www.independent.ie/rss/
-Ireland,TheJournal.ie,https://www.thejournal.ie/feed/
-Ireland,Silicon Republic,https://www.siliconrepublic.com/feed/
-Ireland,The42,https://www.the42.ie/feed/
-Ireland,Extra.ie,https://extra.ie/feed
-Ireland,JOE.ie,https://www.joe.ie/feed
-Ireland,The Irish Sun,https://www.thesun.ie/feed/
-Sweden,Dagens Nyheter,https://www.dn.se/rss/
-Sweden,Svenska Dagbladet,https://www.svd.se/feed/articles.rss
-Sweden,SVT Nyheter,https://www.svt.se/rss.xml
-Sweden,Dagens industri,https://www.di.se/rss
-Sweden,The Local Sweden,https://feeds.thelocal.com:443/rss/se
-Sweden,Sydsvenskan,https://www.sydsvenskan.se/rss
-Sweden,Göteborgs-Posten,https://www.gp.se/rss
-Sweden,Computer Sweden,https://computersweden.se/feed/
-Sweden,Dagens Arena,https://www.dagensarena.se/feed/
-Norway,NRK,https://www.nrk.no/toppsaker.rss
-Norway,Aftenposten,https://www.aftenposten.no/rss
-Norway,VG,https://www.vg.no/rss/feed
-Norway,E24,https://e24.no/rss
-Norway,Bergens Tidende,https://www.bt.no/rss
-Norway,Adresseavisen,https://www.adressa.no/rss
-Norway,Stavanger Aftenblad,https://www.aftenbladet.no/rss
-Norway,The Local Norway,https://feeds.thelocal.com:443/rss/no
-Norway,Klassekampen,https://klassekampen.no/api/newsfeed/rss
-Denmark,DR Nyheder,https://www.dr.dk/nyheder/service/feeds/allenyheder
-Denmark,Børsen,https://borsen.dk/rss
-Denmark,Ingeniøren,https://ing.dk/rss
-Denmark,Version2,https://www.version2.dk/rss
-Denmark,Avisen Danmark,https://www.avisen.dk/rss.aspx
-Denmark,Jyllands-Posten,https://newsletter-proxy.aws.jyllands-posten.dk/v1/top-stories/jyllands-posten.dk
-Denmark,Altinget,https://www.altinget.dk/rss
-Denmark,The Local Denmark,https://feeds.thelocal.com:443/rss/dk
-Denmark,DR Sporten,https://www.dr.dk/nyheder/service/feeds/sporten
-Switzerland,SRF News,https://www.srf.ch/news/bnf/rss/1646
-Switzerland,NZZ,https://www.nzz.ch/international.rss
-Switzerland,Tages-Anzeiger,https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger/
-Switzerland,Tribune de Genève,https://partner-feeds.publishing.tamedia.ch/rss/tdg/
-Switzerland,24 heures,https://partner-feeds.publishing.tamedia.ch/rss/24heures/
-Switzerland,Watson,https://www.watson.ch/api/2.0/rss/index.xml?tag=Front
-Switzerland,Heidi.news,https://www.heidi.news/articles.rss
-Switzerland,Berner Zeitung,https://partner-feeds.publishing.tamedia.ch/rss/bernerzeitung/
-Switzerland,Bajour,https://bajour.ch/api/rss-feed
-Poland,Wirtualna Polska,https://wiadomosci.wp.pl/rss.xml
-Poland,Polsat News,https://www.polsatnews.pl/rss/
-Poland,Spider's Web,https://spidersweb.pl/api/post/feed/feed-gn
-Poland,Money.pl,https://www.money.pl/rss/
-Poland,Notes from Poland,https://notesfrompoland.com/feed/
-Poland,TVN24,https://tvn24.pl/najnowsze.xml
-Poland,Interia Wydarzenia,https://wydarzenia.interia.pl/feed
-Poland,Newsweek Polska,https://www.newsweek.pl/.feed
-Poland,RMF 24,https://www.rmf24.pl/feed
-Indonesia,CNN Indonesia,https://www.cnnindonesia.com/rss
-Indonesia,Republika Online,https://www.republika.co.id/rss
-Indonesia,Tribunnews,https://www.tribunnews.com/rss
-Indonesia,CNBC Indonesia,https://www.cnbcindonesia.com/rss
-Indonesia,Tech in Asia,https://www.techinasia.com/feed
-Indonesia,Okezone,https://www.okezone.com/rss
-Indonesia,DailySocial.id,https://dailysocial.id/feed
-Indonesia,Sindonews,https://www.sindonews.com/feed
-Indonesia,Katadata,https://katadata.co.id/rss
-Nigeria,Punch,https://rss.punchng.com/v1/category/latest_news
-Nigeria,Vanguard,https://www.vanguardngr.com/feed/
-Nigeria,Premium Times,https://www.premiumtimesng.com/feed
-Nigeria,Channels Television,https://www.channelstv.com/feed/
-Nigeria,Nairametrics,https://nairametrics.com/feed/
-Nigeria,Daily Post,https://dailypost.ng/feed/
-Nigeria,ThisDay,https://www.thisdaylive.com/feed/
-Nigeria,Nigerian Tribune,https://tribuneonlineng.com/feed/
-Nigeria,BusinessDay,https://businessday.ng/feed/
-South Africa,IOL,https://iol.co.za/rss/
-South Africa,The South African,https://www.thesouthafrican.com/feed/
-South Africa,Moneyweb,https://www.moneyweb.co.za/feed/
-South Africa,TechCentral,https://techcentral.co.za/feed/
-South Africa,HeraldLIVE,https://theherald.co.za/rss/
-South Africa,Mail & Guardian,https://mg.co.za/rss/
-South Africa,TimesLIVE,https://www.timeslive.co.za/arc/outboundfeeds/rss/
-South Africa,SowetanLIVE,https://www.sowetan.co.za/arc/outboundfeeds/rss/
-South Africa,Business Day,https://www.businessday.co.za/arc/outboundfeeds/rss/
+country,site,category,rss_url
+Türkiye,BBC Türkçe,News/General,https://feeds.bbci.co.uk/turkce/rss.xml
+Türkiye,Cumhuriyet,News/General,https://www.cumhuriyet.com.tr/rss
+Türkiye,DW Türkçe,News/General,https://rss.dw.com/rdf/rss-tur-all
+Türkiye,Hürriyet,News/General,https://www.hurriyet.com.tr/rss/anasayfa
+Türkiye,Webrazzi,Technology,https://webrazzi.com/feed
+Türkiye,Euronews Türkçe,News/General,https://tr.euronews.com/rss
+Türkiye,Sözcü,News/General,https://www.sozcu.com.tr/feeds-rss-category-sozcu
+Türkiye,NTV,News/General,https://www.ntv.com.tr/turkiye.rss
+Türkiye,Anadolu Ajansı,News/General,https://www.aa.com.tr/tr/rss/default?cat=guncel
+United States,The New York Times,News/General,https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+United States,CNN,News/General,http://rss.cnn.com/rss/edition.rss
+United States,NPR,News/General,https://feeds.npr.org/1001/rss.xml
+United States,The Washington Post World,News/General,https://feeds.washingtonpost.com/rss/world
+United States,TechCrunch,Technology,https://techcrunch.com/feed/
+United States,The Verge,Technology,https://www.theverge.com/rss/index.xml
+United States,Wired,Technology,https://www.wired.com/feed/rss
+United States,NBC News,News/General,https://feeds.nbcnews.com/nbcnews/public/news
+United States,Fox News,News/General,https://moxie.foxnews.com/google-publisher/latest.xml
+United Kingdom,BBC News,News/General,https://feeds.bbci.co.uk/news/rss.xml
+United Kingdom,The Guardian World,News/General,https://www.theguardian.com/world/rss
+United Kingdom,Sky News,News/General,https://feeds.skynews.com/feeds/rss/home.xml
+United Kingdom,Financial Times,Business/Economy,https://www.ft.com/rss/home/international
+United Kingdom,The Economist,Business/Economy,https://www.economist.com/finance-and-economics/rss.xml
+United Kingdom,Daily Mail,News/General,https://www.dailymail.com/articles.rss
+United Kingdom,Metro,News/General,https://metro.co.uk/feed/
+United Kingdom,Evening Standard,News/General,https://www.standard.co.uk/rss
+United Kingdom,The Sun,News/General,https://www.thesun.co.uk/feed/
+Germany,Tagesschau,News/General,https://www.tagesschau.de/index~rss2.xml
+Germany,Der Spiegel,News/General,https://www.spiegel.de/schlagzeilen/index.rss
+Germany,ZDF heute,News/General,https://www.zdfheute.de/rss/zdf/nachrichten
+Germany,Die Zeit,News/General,https://newsfeed.zeit.de/index
+Germany,heise online,Technology,https://www.heise.de/rss/heise-atom.xml
+Germany,Süddeutsche Zeitung,News/General,https://rss.sueddeutsche.de/rss/Topthemen
+Germany,n-tv,News/General,https://www.n-tv.de/rss
+Germany,Stern,News/General,https://www.stern.de/feed/standard/all/
+Germany,Handelsblatt,Business/Economy,https://feeds.cms.handelsblatt.com/schlagzeilen
+France,Le Monde,News/General,https://www.lemonde.fr/rss/une.xml
+France,Le Figaro,News/General,https://www.lefigaro.fr/rss/figaro_actualites.xml
+France,France 24,News/General,https://www.france24.com/fr/rss
+France,RFI,News/General,https://www.rfi.fr/fr/rss
+France,Franceinfo,News/General,https://www.franceinfo.fr/titres.rss
+France,Libération,News/General,https://www.liberation.fr/arc/outboundfeeds/rss/?outputType=xml
+France,Mediapart,News/General,https://www.mediapart.fr/articles/feed
+France,L'Express,News/General,https://www.lexpress.fr/arc/outboundfeeds/rss/alaune.xml
+France,Courrier international,News/General,https://www.courrierinternational.com/feed/all/rss.xml
+Spain,El País,News/General,https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
+Spain,El Mundo,News/General,https://www.elmundo.es/rss/portada.xml
+Spain,20minutos,News/General,https://www.20minutos.es/rss
+Spain,La Vanguardia,News/General,https://www.lavanguardia.com/rss/home.xml
+Spain,Xataka,Technology,https://www.xataka.com/feedburner.xml
+Spain,ElDiario.es,News/General,https://www.eldiario.es/rss/
+Spain,El Español,News/General,https://www.elespanol.com/rss/
+Spain,Marca,Sports,https://www.marca.com/rss/portada.xml
+Spain,Cinco Días,Business/Economy,https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada
+Italy,ANSA,News/General,https://www.ansa.it/sito/ansait_rss.xml
+Italy,la Repubblica,News/General,https://www.repubblica.it/rss/homepage/rss2.0.xml
+Italy,Corriere della Sera,News/General,https://www.corriere.it/rss/homepage.xml
+Italy,Il Sole 24 Ore,Business/Economy,https://www.ilsole24ore.com/rss/italia.xml
+Italy,Wired Italia,Technology,https://www.wired.it/feed/rss
+Italy,Il Fatto Quotidiano,News/General,https://www.ilfattoquotidiano.it/feed/
+Italy,Rai News,News/General,https://www.rainews.it/rss/tutti
+Italy,Il Messaggero,News/General,https://www.ilmessaggero.it/rss/home.xml
+Italy,Adnkronos,News/General,https://www.adnkronos.com/RSS_PrimaPagina.xml
+Netherlands,NOS Nieuws,News/General,https://feeds.nos.nl/nosnieuwsalgemeen
+Netherlands,NRC,News/General,https://www.nrc.nl/rss/
+Netherlands,De Telegraaf,News/General,https://www.telegraaf.nl/rss/
+Netherlands,NU.nl,News/General,https://www.nu.nl/rss/Algemeen
+Netherlands,RTL Nieuws,News/General,https://www.rtl.nl/rss.xml
+Netherlands,Algemeen Dagblad,News/General,https://www.ad.nl/home/rss.xml
+Netherlands,Het Parool,News/General,https://www.parool.nl/rss.xml
+Netherlands,Trouw,News/General,https://www.trouw.nl/rss.xml
+Netherlands,DutchNews.nl,News/General,https://www.dutchnews.nl/feed/
+Russia,Meduza (English),News/General,https://meduza.io/rss/en/all
+Russia,BBC Russian,News/General,https://feeds.bbci.co.uk/russian/rss.xml
+Russia,The Moscow Times,News/General,https://www.themoscowtimes.com/rss/news
+Russia,Novaya Gazeta Europe,News/General,https://novayagazeta.eu/feed/rss
+Russia,Kommersant,Business/Economy,https://www.kommersant.ru/rss/news.xml
+Russia,Meduza (RU),News/General,https://meduza.io/rss/all
+Russia,RBC,Business/Economy,https://rssexport.rbc.ru/rbcnews/news/30/full.rss
+Russia,TASS,News/General,https://tass.com/rss/v2.xml
+Russia,Lenta.ru,News/General,https://lenta.ru/rss/news
+Ukraine,Ukrainska Pravda,News/General,https://www.pravda.com.ua/rss/
+Ukraine,Kyiv Post,News/General,https://www.kyivpost.com/feed
+Ukraine,Ukrinform (English),News/General,https://www.ukrinform.net/rss/block-lastnews
+Ukraine,Espreso,News/General,https://espreso.tv/rss
+Ukraine,The New Voice of Ukraine,News/General,https://english.nv.ua/rss/all_english.xml
+Ukraine,Ukrainska Pravda (EN),News/General,https://www.pravda.com.ua/eng/rss/
+Ukraine,Ukrinform (UA),News/General,https://www.ukrinform.ua/rss/block-lastnews
+Ukraine,TSN,News/General,https://tsn.ua/rss
+Ukraine,ArmyInform,News/General,https://armyinform.com.ua/feed/
+Japan,The Japan Times,News/General,https://www.japantimes.co.jp/feed/
+Japan,NHK News,News/General,https://www3.nhk.or.jp/rss/news/cat0.xml
+Japan,The Asahi Shimbun,News/General,https://www.asahi.com/rss/asahi/newsheadlines.rdf
+Japan,Nikkei Asia,Business/Economy,https://asia.nikkei.com/rss/feed/nar
+Japan,SoraNews24,Culture/Entertainment,https://soranews24.com/feed/
+Japan,Nippon.com,Culture/Entertainment,https://www.nippon.com/list/feed/rss_en
+Japan,Anime News Network,Culture/Entertainment,https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us
+Japan,Tokyo Cheapo,Culture/Entertainment,https://tokyocheapo.com/feed/
+Japan,Unseen Japan,Culture/Entertainment,https://unseen-japan.com/feed/
+South Korea,Yonhap,News/General,https://en.yna.co.kr/RSS/news.xml
+South Korea,The Korea Times,News/General,https://feed.koreatimes.co.kr/k/allnews.xml
+South Korea,Chosun Ilbo,News/General,https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml
+South Korea,The Hankyoreh,News/General,https://www.hani.co.kr/rss
+South Korea,KBS World,News/General,https://world.kbs.co.kr/rss/rss_news.htm?lang=e
+South Korea,Korea Herald,News/General,https://www.koreaherald.com/rss/newsAll
+South Korea,Donga Ilbo,News/General,https://rss.donga.com/national.xml
+South Korea,Maeil Business Newspaper,Business/Economy,https://www.mk.co.kr/rss/30000001/
+South Korea,SBS News,Politics,https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01
+China,ECNS,News/General,https://www.ecns.cn/rss/rss.xml
+China,CGTN,News/General,https://www.cgtn.com/subscribe/rss/section/china.xml
+China,South China Morning Post,News/General,https://www.scmp.com/rss/91/feed/
+China,Sixth Tone,Culture/Entertainment,https://api.sixthtone.com/cont/output/rssApi
+China,Pandaily,Technology,https://pandaily.com/feed/
+China,Global Times,News/General,https://www.globaltimes.cn/rss/outbrain.xml
+China,CGTN World,News/General,https://www.cgtn.com/subscribe/rss/section/world.xml
+China,China Digital Times,Politics,https://chinadigitaltimes.net/feed/
+China,People's Daily Online,News/General,http://en.people.cn/rss/90777.xml
+India,The Times of India,News/General,https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+India,The Hindu,News/General,https://www.thehindu.com/news/national/feeder/default.rss
+India,Hindustan Times,News/General,https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml
+India,The Indian Express,News/General,https://indianexpress.com/section/india/feed/
+India,Mint,Business/Economy,https://www.livemint.com/rss/news
+India,NDTV,News/General,https://feeds.feedburner.com/ndtvnews-top-stories
+India,The Economic Times,Business/Economy,https://economictimes.indiatimes.com/rssfeedstopstories.cms
+India,India Today,News/General,https://www.indiatoday.in/rss/home
+India,BBC Hindi,News/General,https://feeds.bbci.co.uk/hindi/rss.xml
+Brazil,G1,News/General,https://g1.globo.com/rss/g1/
+Brazil,Folha de S.Paulo,News/General,https://feeds.folha.uol.com.br/emcimadahora/rss091.xml
+Brazil,O Globo,News/General,https://oglobo.globo.com/rss/oglobo/
+Brazil,Estadão,News/General,https://www.estadao.com.br/arc/outboundfeeds/rss/?outputType=xml
+Brazil,CNN Brasil,News/General,https://admin.cnnbrasil.com.br/feed/
+Brazil,Metrópoles,News/General,https://www.metropoles.com/feed
+Brazil,Exame,Business/Economy,https://exame.com/feed/
+Brazil,InfoMoney,Business/Economy,https://www.infomoney.com.br/feed/
+Brazil,Agência Brasil,News/General,https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+Mexico,El Financiero,Business/Economy,https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml
+Mexico,Expansión,Business/Economy,https://expansion.mx/rss
+Mexico,La Jornada,News/General,https://www.jornada.com.mx/rss/edicion.xml?v=1
+Mexico,Reforma,News/General,https://www.reforma.com/rss/portada.xml
+Mexico,Xataka México,Technology,https://www.xataka.com.mx/feedburner.xml
+Mexico,Excélsior,News/General,https://www.excelsior.com.mx/rss
+Mexico,24 Horas,News/General,https://24-horas.mx/feed/
+Mexico,Alto Nivel,Business/Economy,https://www.altonivel.com.mx/feed/
+Mexico,Diario de Yucatán,News/General,https://www.yucatan.com.mx/feed
+Canada,CBC Top Stories,News/General,https://www.cbc.ca/webfeed/rss/rss-topstories
+Canada,The Globe and Mail,News/General,https://www.theglobeandmail.com/arc/outboundfeeds/rss/?outputType=xml
+Canada,National Post,News/General,https://nationalpost.com/feed/
+Canada,La Presse,News/General,https://www.lapresse.ca/actualites/rss
+Canada,Global News,News/General,https://globalnews.ca/feed/
+Canada,Le Devoir,News/General,https://www.ledevoir.com/rss/manchettes.xml
+Canada,Financial Post,Business/Economy,https://financialpost.com/feed/
+Canada,Toronto Sun,News/General,https://torontosun.com/feed/
+Canada,The Tyee,News/General,https://thetyee.ca/rss2.xml
+Australia,ABC News,News/General,https://www.abc.net.au/news/feed/51120/rss.xml
+Australia,The Sydney Morning Herald,News/General,https://www.smh.com.au/rss/feed.xml
+Australia,The Guardian Australia,News/General,https://www.theguardian.com/au/rss
+Australia,SBS News,News/General,https://www.sbs.com.au/news/feed
+Australia,7News,News/General,https://7news.com.au/rss
+Australia,The Age,News/General,https://www.theage.com.au/rss/feed.xml
+Australia,Brisbane Times,News/General,https://www.brisbanetimes.com.au/rss/feed.xml
+Australia,The Conversation AU,News/General,https://theconversation.com/au/articles.atom
+Australia,Crikey,Politics,https://www.crikey.com.au/feed/
+Saudi Arabia,Saudi Gazette,News/General,https://saudigazette.com.sa/rssFeed/74
+Saudi Arabia,Al Watan,News/General,https://www.alwatan.com.sa/rss.xml
+Saudi Arabia,Al Madina,News/General,https://www.al-madina.com/rssFeed/193
+Saudi Arabia,Asharq Al-Awsat,News/General,https://english.aawsat.com/feed
+Saudi Arabia,Sabq,News/General,https://sabq.org/api/rss/articles
+Saudi Arabia,Al Bilad,News/General,https://www.albiladpress.com/rss
+Saudi Arabia,Al Jazirah,News/General,https://www.al-jazirah.com/rss/ln.xml
+Saudi Arabia,Ajel,News/General,https://ajel.sa/rss.xml
+Saudi Arabia,Asharq Al-Awsat Arabic,News/General,https://aawsat.com/feed
+Egypt,Egypt Independent,News/General,https://www.egyptindependent.com/feed/
+Egypt,Daily News Egypt,News/General,https://dailynewsegypt.com/feed/
+Egypt,Mada Masr,News/General,https://www.madamasr.com/en/feed/
+Egypt,Enterprise,Business/Economy,https://enterpriseam.com/egypt/feed/
+Egypt,Sada Elbalad English,News/General,https://see.news/feed
+Egypt,Egyptian Streets,News/General,https://egyptianstreets.com/feed/
+Egypt,Cairo 24,News/General,https://www.cairo24.com/rss.aspx
+Egypt,Dostor,News/General,https://www.dostor.org/rss
+Egypt,Daily News Egypt – Egypt,News/General,https://dailynewsegypt.com/category/egypt/feed/
+Argentina,Clarín,News/General,https://www.clarin.com/rss/lo-ultimo/
+Argentina,La Nación,News/General,https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+Argentina,Infobae,News/General,https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml
+Argentina,El Destape,News/General,https://www.eldestapeweb.com/adjuntos/177/rss/home.xml
+Argentina,TN,News/General,https://tn.com.ar/arc/outboundfeeds/rss/?outputType=xml
+Argentina,Perfil,News/General,https://www.perfil.com/feed
+Argentina,El Cronista,Business/Economy,https://www.cronista.com/arc/outboundfeeds/rss/?outputType=xml
+Argentina,Clarín Mundo,News/General,https://www.clarin.com/rss/mundo/
+Argentina,Infobae América,News/General,https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/
+Ireland,The Irish Times,News/General,https://www.irishtimes.com/arc/outboundfeeds/rss/?outputType=xml
+Ireland,RTÉ News,News/General,https://www.rte.ie/feeds/rss/?index=/news/
+Ireland,Irish Independent,News/General,https://www.independent.ie/rss/
+Ireland,TheJournal.ie,News/General,https://www.thejournal.ie/feed/
+Ireland,Silicon Republic,Technology,https://www.siliconrepublic.com/feed/
+Ireland,The42,Sports,https://www.the42.ie/feed/
+Ireland,Extra.ie,News/General,https://extra.ie/feed
+Ireland,JOE.ie,Culture/Entertainment,https://www.joe.ie/feed
+Ireland,RTÉ Business,Business/Economy,https://www.rte.ie/feeds/rss/?index=/news/business/
+Sweden,Dagens Nyheter,News/General,https://www.dn.se/rss/
+Sweden,Svenska Dagbladet,News/General,https://www.svd.se/feed/articles.rss
+Sweden,SVT Nyheter,News/General,https://www.svt.se/rss.xml
+Sweden,Dagens industri,Business/Economy,https://www.di.se/rss
+Sweden,The Local Sweden,News/General,https://feeds.thelocal.com:443/rss/se
+Sweden,Sydsvenskan,News/General,https://www.sydsvenskan.se/rss
+Sweden,Göteborgs-Posten,News/General,https://www.gp.se/rss
+Sweden,Computer Sweden,Technology,https://computersweden.se/feed/
+Sweden,Dagens Arena,Politics,https://www.dagensarena.se/feed/
+Norway,NRK,News/General,https://www.nrk.no/toppsaker.rss
+Norway,Aftenposten,News/General,https://www.aftenposten.no/rss
+Norway,VG,News/General,https://www.vg.no/rss/feed
+Norway,E24,Business/Economy,https://e24.no/rss
+Norway,Bergens Tidende,News/General,https://www.bt.no/rss
+Norway,Adresseavisen,News/General,https://www.adressa.no/rss
+Norway,Stavanger Aftenblad,News/General,https://www.aftenbladet.no/rss
+Norway,The Local Norway,News/General,https://feeds.thelocal.com:443/rss/no
+Norway,Klassekampen,Politics,https://klassekampen.no/api/newsfeed/rss
+Denmark,DR Nyheder,News/General,https://www.dr.dk/nyheder/service/feeds/allenyheder
+Denmark,Børsen,Business/Economy,https://borsen.dk/rss
+Denmark,Ingeniøren,Technology,https://ing.dk/rss
+Denmark,Version2,Technology,https://www.version2.dk/rss
+Denmark,Avisen Danmark,News/General,https://www.avisen.dk/rss.aspx
+Denmark,Jyllands-Posten,News/General,https://newsletter-proxy.aws.jyllands-posten.dk/v1/top-stories/jyllands-posten.dk
+Denmark,Altinget,Politics,https://www.altinget.dk/rss
+Denmark,The Local Denmark,News/General,https://feeds.thelocal.com:443/rss/dk
+Denmark,DR Sporten,Sports,https://www.dr.dk/nyheder/service/feeds/sporten
+Switzerland,SRF News,News/General,https://www.srf.ch/news/bnf/rss/1646
+Switzerland,NZZ,News/General,https://www.nzz.ch/international.rss
+Switzerland,Tages-Anzeiger,News/General,https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger/
+Switzerland,Tribune de Genève,News/General,https://partner-feeds.publishing.tamedia.ch/rss/tdg/
+Switzerland,24 heures,News/General,https://partner-feeds.publishing.tamedia.ch/rss/24heures/
+Switzerland,Watson,News/General,https://www.watson.ch/api/2.0/rss/index.xml?tag=Front
+Switzerland,Heidi.news,News/General,https://www.heidi.news/articles.rss
+Switzerland,Berner Zeitung,News/General,https://partner-feeds.publishing.tamedia.ch/rss/bernerzeitung/
+Switzerland,Bajour,News/General,https://bajour.ch/api/rss-feed
+Poland,Wirtualna Polska,News/General,https://wiadomosci.wp.pl/rss.xml
+Poland,Polsat News,News/General,https://www.polsatnews.pl/rss/
+Poland,Spider's Web,Technology,https://spidersweb.pl/api/post/feed/feed-gn
+Poland,Money.pl,Business/Economy,https://www.money.pl/rss/
+Poland,Notes from Poland,News/General,https://notesfrompoland.com/feed/
+Poland,TVN24,News/General,https://tvn24.pl/najnowsze.xml
+Poland,Interia Wydarzenia,News/General,https://wydarzenia.interia.pl/feed
+Poland,Newsweek Polska,News/General,https://www.newsweek.pl/.feed
+Poland,RMF 24,News/General,https://www.rmf24.pl/feed
+Indonesia,CNN Indonesia,News/General,https://www.cnnindonesia.com/rss
+Indonesia,Republika Online,News/General,https://www.republika.co.id/rss
+Indonesia,Tribunnews,News/General,https://www.tribunnews.com/rss
+Indonesia,CNBC Indonesia,Business/Economy,https://www.cnbcindonesia.com/rss
+Indonesia,Tech in Asia,Technology,https://www.techinasia.com/feed
+Indonesia,Okezone,News/General,https://www.okezone.com/rss
+Indonesia,DailySocial.id,Technology,https://dailysocial.id/feed
+Indonesia,Sindonews,News/General,https://www.sindonews.com/feed
+Indonesia,Katadata,Business/Economy,https://katadata.co.id/rss
+Nigeria,Punch,News/General,https://rss.punchng.com/v1/category/latest_news
+Nigeria,Vanguard,News/General,https://www.vanguardngr.com/feed/
+Nigeria,Premium Times,News/General,https://www.premiumtimesng.com/feed
+Nigeria,Channels Television,News/General,https://www.channelstv.com/feed/
+Nigeria,Nairametrics,Business/Economy,https://nairametrics.com/feed/
+Nigeria,Daily Post,News/General,https://dailypost.ng/feed/
+Nigeria,ThisDay,News/General,https://www.thisdaylive.com/feed/
+Nigeria,Nigerian Tribune,News/General,https://tribuneonlineng.com/feed/
+Nigeria,BusinessDay,Business/Economy,https://businessday.ng/feed/
+South Africa,IOL,News/General,https://iol.co.za/rss/
+South Africa,The South African,News/General,https://www.thesouthafrican.com/feed/
+South Africa,Moneyweb,Business/Economy,https://www.moneyweb.co.za/feed/
+South Africa,TechCentral,Technology,https://techcentral.co.za/feed/
+South Africa,HeraldLIVE,News/General,https://theherald.co.za/rss/
+South Africa,Mail & Guardian,News/General,https://mg.co.za/rss/
+South Africa,TimesLIVE,News/General,https://www.timeslive.co.za/arc/outboundfeeds/rss/
+South Africa,SowetanLIVE,News/General,https://www.sowetan.co.za/arc/outboundfeeds/rss/
+South Africa,Business Day,Business/Economy,https://www.businessday.co.za/arc/outboundfeeds/rss/
